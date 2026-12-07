@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "hostname": "blog.trance-0.com",
   "timeZone": "Asia/Shanghai",
-  "updatedThrough": "2026-11-29",
+  "updatedThrough": "2026-12-06",
   "days": [
     {
       "date": "2026-07-04",
@@ -946,6 +946,58 @@
     },
     {
       "date": "2026-11-29",
+      "visitors": 0,
+      "pageviews": 0,
+      "pages": {}
+    },
+    {
+      "date": "2026-11-30",
+      "visitors": 0,
+      "pageviews": 0,
+      "pages": {}
+    },
+    {
+      "date": "2026-12-01",
+      "visitors": 0,
+      "pageviews": 0,
+      "pages": {}
+    },
+    {
+      "date": "2026-12-02",
+      "visitors": 0,
+      "pageviews": 0,
+      "pages": {}
+    },
+    {
+      "date": "2026-12-03",
+      "visitors": 0,
+      "pageviews": 0,
+      "pages": {}
+    },
+    {
+      "date": "2026-12-04",
+      "visitors": 2,
+      "pageviews": 2,
+      "pages": {
+        "/": {
+          "visitors": 2,
+          "pageviews": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "visitors": 2,
+      "pageviews": 2,
+      "pages": {
+        "/archive/cse247-class-12": {
+          "visitors": 2,
+          "pageviews": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
       "visitors": 0,
       "pageviews": 0,
       "pages": {}
